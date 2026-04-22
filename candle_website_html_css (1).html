@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ignelle Candle</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #eee;
+    }
+
+    header {
+      background: #3b0a0a;
+      padding: 20px;
+      text-align: center;
+    }
+
+    header img {
+      height: 60px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #f5d0c5;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 80px 20px;
+      text-align: center;
+      background: radial-gradient(circle, #2a0a0a, #000);
+    }
+
+    .flame {
+      width: 20px;
+      height: 40px;
+      background: radial-gradient(ellipse at center, #ffcc80 0%, #ff6f00 70%);
+      border-radius: 50% 50% 50% 50%;
+      margin: 0 auto 20px;
+      animation: flicker 1s infinite ease-in-out;
+      box-shadow: 0 0 20px #ff6f00, 0 0 40px #ff3d00;
+    }
+
+    @keyframes flicker {
+      0% { transform: scale(1) rotate(0deg); opacity: 1; }
+      25% { transform: scale(1.1) rotate(2deg); opacity: 0.9; }
+      50% { transform: scale(0.95) rotate(-2deg); opacity: 1; }
+      75% { transform: scale(1.05) rotate(1deg); opacity: 0.95; }
+      100% { transform: scale(1) rotate(0deg); opacity: 1; }
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: #1a1a1a;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+      text-align: center;
+    }
+
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 10px 20px;
+      background: #8b1e1e;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="logo.png" alt="Ignelle Logo">
+  <nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="flame"></div>
+  <h2>Ignite the Moment ✨</h2>
+  <p>Luxury handmade candles for every mood</p>
+</section>
+
+<section id="products" class="products">
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Candle">
+    <h3>Lavender Bliss</h3>
+    <p>₹299</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Candle">
+    <h3>Vanilla Dream</h3>
+    <p>₹349</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+  <div class="card">
+    <img src="https://via.placeholder.com/200" alt="Candle">
+    <h3>Rose Glow</h3>
+    <p>₹399</p>
+    <a href="#" class="btn">Buy Now</a>
+  </div>
+</section>
+
+<footer id="contact">
+  <p>Contact: ignelle@email.com</p>
+  <p>© 2026 Ignelle Candle</p>
+</footer>
+
+</body>
+</html>
